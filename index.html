@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>城市运行一网统管</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* 全局字号标准化 - 定义 16px 为系统基准 */
+      :root {
+        --admin-font-size: 16px;
+        --admin-primary-color: #2563eb;
+      }
+
+      body {
+        font-size: var(--admin-font-size);
+      }
+
+      /* 强制所有表单控件和表格文字至少为 16px */
+      input, select, textarea, button, table {
+        font-size: var(--admin-font-size) !important;
+      }
+
+      /* 增强版滚动条 */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c1c1c1; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a8a8a8; 
+      }
+      
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* 标签栏背景 */
+      .admin-tab-bar {
+        background-color: #f0f2f5;
+        border-bottom: 1px solid #d1d5db;
+        padding-top: 8px;
+      }
+
+      /* 调大页签字号与尺寸 */
+      .admin-tab {
+        position: relative;
+        height: 44px;
+        min-width: 120px;
+        max-width: 220px;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        font-size: 15px;
+        margin-right: 3px;
+        border: 1px solid #d1d5db;
+        border-bottom: none;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.1s linear;
+        user-select: none;
+      }
+
+      .admin-tab-active {
+        background-color: #ffffff;
+        color: var(--admin-primary-color);
+        border-color: #d1d5db;
+        z-index: 10;
+        margin-bottom: -1px;
+        height: 45px; 
+        font-weight: 600;
+      }
+
+      .admin-tab-active::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background-color: var(--admin-primary-color);
+      }
+
+      .admin-tab-inactive {
+        background-color: #fafafa;
+        color: #64748b;
+        border-color: #d1d5db;
+      }
+
+      .admin-tab-inactive:hover {
+        background-color: #f1f5f9;
+        color: #1e293b;
+      }
+
+      .tab-close-btn {
+        margin-left: 10px;
+        padding: 3px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+        opacity: 0.5;
+      }
+      .tab-close-btn:hover {
+        background-color: #ef4444;
+        color: white;
+        opacity: 1;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

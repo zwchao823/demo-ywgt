@@ -1,0 +1,5 @@
+{
+  "name": "城市运行一网统管",
+  "description": "基于React和Tailwind开发的高保真城市运行一网统管管理后台，包含模块管理、树状结构导航及复杂数据表格交互。",
+  "requestFramePermissions": []
+}
